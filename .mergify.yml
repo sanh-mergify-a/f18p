@@ -1,5 +1,6 @@
 merge_protections_settings:
-  auto_merge_conditions: true
+  auto_merge_conditions:
+    - -from-fork
 
 merge_protections:
   - name: require-review-and-ci
